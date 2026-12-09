@@ -1,0 +1,12 @@
+{
+  "name": "colabrun-website",
+  "version": "1.0.0",
+  "description": "ColabRun marketing site — static site served by a small Node/Express server.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
