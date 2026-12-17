@@ -1,12 +1,26 @@
 {
   "name": "colabrun-website",
   "version": "1.0.0",
-  "description": "ColabRun marketing site — static site served by a small Node/Express server.",
+  "private": true,
+  "description": "ColabRun marketing site — Next.js App Router.",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.1.0",
+    "typescript": "^5"
   }
 }
